@@ -1,1 +1,1 @@
-* Release Notes: 3.1
+* [Release Notes: 3.1](https://github.com/lucazav/sqlserverpartitionmanager/wiki/Release-Notes:-3.1)
